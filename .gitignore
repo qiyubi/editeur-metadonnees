@@ -1,0 +1,12 @@
+# Fichiers générés par build\Construire.ps1
+EditeurMetadonnees.exe
+EditeurMetadonnees.ico
+
+# ExifTool est téléchargé par Installer.ps1, il n'est pas versionné
+exiftool/
+
+# Sorties de release
+dist/
+
+# Copies de sauvegarde d'ExifTool
+*_original
